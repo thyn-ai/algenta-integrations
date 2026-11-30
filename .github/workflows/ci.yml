@@ -34,6 +34,10 @@ jobs:
         run: python scripts/check-no-engine-dependency.py --root .
       - name: Run the checker's own regression tests (proves it catches violations)
         run: python scripts/test_check_no_engine_dependency.py
+      - name: Validate compiled tool requirements
+        run: python scripts/check_requirements_locks.py
+      - name: Test compiled-requirements guard
+        run: python scripts/test_check_requirements_locks.py
 
   # Regression tests for the zero-PR release automation (see .github/workflows/auto-release.yml
   # and scripts/compute_release_bumps.py). Only exercises the script directly against throwaway
