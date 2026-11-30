@@ -36,7 +36,7 @@ def _logical_lines(text: str) -> Iterator[str]:
         line = raw_line.strip()
         if not line or line.startswith("#"):
             continue
-        line = line.split(" #", 1)[0].rstrip()
+        line = line.split(" # ", 1)[0].rstrip()
         if not line:
             continue
         if line.endswith("\\"):
@@ -52,7 +52,7 @@ def _declared_packages(source: str) -> set[str]:
     packages = set()
     for line in _logical_lines(source):
         match = _DECLARATION.match(line)
-        if not match or line.startswith("-"):
+        if not match:
             raise ValueError(f"unsupported direct requirement: {line}")
         packages.add(_normalise(match.group("name")))
     if not packages:
