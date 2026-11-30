@@ -1,0 +1,8 @@
+# pip-compile reads [tool.pip-tools]; Dependabot also reads [pip-tools].
+# Keep declared bootstrap packages and hashes in generated locks (sdk#238).
+[tool.pip-tools]
+allow-unsafe = true
+generate-hashes = true
+
+[pip-tools]
+allow-unsafe = true
