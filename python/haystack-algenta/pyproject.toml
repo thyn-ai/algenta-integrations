@@ -46,6 +46,8 @@ classifiers = [
 #     and 3.5.0) also passes all 63 tests, including direct verification of the private `State` /
 #     `Agent._run_step` / `_run_hooks` / `_validate_hooks` compatibility seam.
 #   * `mcp-haystack` 1.4.1 with `mcp` 1.29.0 and 2.1.1 with `mcp` 1.30.0 both pass.
+#   * `mcp-haystack` 2.2.0 with `mcp` 1.30.0 and `haystack-ai` 3.5.0 passes all 63 tests on
+#     Python 3.12.
 #   * `mcp==2.0.0` (what `pip install mcp` resolves to today with no upper bound at all)
 #     genuinely breaks this
 #     package's own test suite: `mcp.server.fastmcp.FastMCP` was renamed to
