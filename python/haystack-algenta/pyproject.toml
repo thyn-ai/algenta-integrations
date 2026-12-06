@@ -39,7 +39,7 @@ classifiers = [
 #
 # Every upper bound below is a real, currently-live, verified-live pin, not a defensive guess --
 # each end of each range was actually installed and run against this package's own test suite
-# (`uv run pytest haystack-algenta -v`, 63 passed both times):
+# (`uv run pytest haystack-algenta -v`, 63 tests passed per run):
 #   * `haystack-ai` 3.0.0 (this repository's own CI-pinned floor) and 3.1.1 (the newest release
 #     at time of writing) both pass.
 #   * Every stable `haystack-ai` release from 3.2.0 through 3.5.0 (3.2.0, 3.3.0, 3.4.0, 3.4.1,
