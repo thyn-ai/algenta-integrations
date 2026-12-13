@@ -53,47 +53,66 @@ export class Algenta implements INodeType {
 		credentials: [{ name: 'algentaApi', required: true }],
 		properties: [
 			{
+				displayName: 'Resource',
+				name: 'resource',
+				type: 'options',
+				noDataExpression: true,
+				default: 'contract',
+				options: [
+					{ name: 'Contract', value: 'contract' },
+					{ name: 'Data', value: 'data' },
+					{ name: 'Decision', value: 'decision' },
+				],
+			},
+			{
 				displayName: 'Operation',
 				name: 'operation',
 				type: 'options',
 				noDataExpression: true,
 				default: GET_CONTRACT,
+				displayOptions: { show: { resource: ['contract', 'data', 'decision'] } },
 				options: [
 					{
 						name: 'Get Contract',
 						value: GET_CONTRACT,
 						description: 'Fetch the live capability/discovery contract for the connected engine',
 						action: 'Get the engine capability contract',
+						displayOptions: { show: { resource: ['contract'] } },
 					},
 					{
 						name: 'Query Data',
 						value: QUERY_DATA,
 						description: 'Run one governed exact query against an authorized, connected dataset',
 						action: 'Query governed data',
+						displayOptions: { show: { resource: ['data'] } },
 					},
 					{
 						name: 'Simulate',
 						value: SIMULATE,
 						description: 'Run a Monte Carlo / decision simulation over a scenario definition',
 						action: 'Simulate a decision scenario',
+						displayOptions: { show: { resource: ['decision'] } },
 					},
 					{
 						name: 'Recommend',
 						value: RECOMMEND,
 						description: 'Return a governed recommendation without a full simulation run',
 						action: 'Recommend for a decision scenario',
+						displayOptions: { show: { resource: ['decision'] } },
 					},
 					{
 						name: 'Plan Decision',
 						value: PLAN_DECISION,
 						description: 'Produce a structured decision-plan summary for human/governance review',
 						action: 'Plan a decision',
+						displayOptions: { show: { resource: ['decision'] } },
 					},
 					{
 						name: 'Log Decision',
 						value: LOG_DECISION,
 						description: 'Persist a decision record to decision memory and return a decision ID',
 						action: 'Log a decision',
+						displayOptions: { show: { resource: ['decision'] } },
 					},
 					{
 						name: 'Execute Decision',
@@ -101,6 +120,7 @@ export class Algenta implements INodeType {
 						description:
 							'Dispatch one logged decision to a webhook for real-world execution and return the execution receipt (safety-critical)',
 						action: 'Execute a logged decision',
+						displayOptions: { show: { resource: ['decision'] } },
 					},
 				],
 			},
