@@ -15,25 +15,30 @@ describe('resource declaration', () => {
 	it('groups every operation under an explicit resource without changing defaults', () => {
 		const properties = new Algenta().description.properties;
 		const resource = properties.find((property) => property.name === 'resource');
-		const operation = properties.find((property) => property.name === 'operation');
+		const operations = properties.filter((property) => property.name === 'operation');
 
 		expect(resource).toBeDefined();
-		expect(resource?.default).toBe('contract');
-		expect(resource?.options?.map((option) => option.value)).toEqual(['contract', 'data', 'decision']);
-		expect(operation?.default).toBe(GET_CONTRACT);
-		expect(operation?.options).toHaveLength(7);
+		expect(resource?.default).toBe('capability');
+		expect(resource?.options?.map((option) => option.value)).toEqual(['capability', 'dataset', 'workflow']);
+		expect(operations).toHaveLength(3);
 
-		const expectedResource: Record<string, string> = {
-			[GET_CONTRACT]: 'contract',
-			[QUERY_DATA]: 'data',
-			[SIMULATE]: 'decision',
-			[RECOMMEND]: 'decision',
-			[PLAN_DECISION]: 'decision',
-			[LOG_DECISION]: 'decision',
-			[EXECUTE_DECISION]: 'decision',
-		};
-		for (const option of operation?.options ?? []) {
-			expect(option.displayOptions?.show?.resource).toEqual([expectedResource[String(option.value)]]);
+		const expected = [
+			{ resource: 'capability', defaultOperation: GET_CONTRACT, options: [GET_CONTRACT] },
+			{ resource: 'dataset', defaultOperation: QUERY_DATA, options: [QUERY_DATA] },
+			{
+				resource: 'workflow',
+				defaultOperation: SIMULATE,
+				options: [SIMULATE, RECOMMEND, PLAN_DECISION, LOG_DECISION, EXECUTE_DECISION],
+			},
+		];
+		for (const [index, operation] of operations.entries()) {
+			const expectation = expected[index];
+			expect(operation.default).toBe(expectation.defaultOperation);
+			expect(operation.displayOptions?.show?.resource).toEqual([expectation.resource]);
+			expect(operation.options?.map((option) => option.value)).toEqual(expectation.options);
+			for (const option of operation.options ?? []) {
+				expect(option.displayOptions).toBeUndefined();
+			}
 		}
 	});
 });
