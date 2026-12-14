@@ -53,11 +53,24 @@ export class Algenta implements INodeType {
 		credentials: [{ name: 'algentaApi', required: true }],
 		properties: [
 			{
+				displayName: 'Resource',
+				name: 'resource',
+				type: 'options',
+				noDataExpression: true,
+				default: 'capability',
+				options: [
+					{ name: 'Capability', value: 'capability' },
+					{ name: 'Dataset', value: 'dataset' },
+					{ name: 'Workflow', value: 'workflow' },
+				],
+			},
+			{
 				displayName: 'Operation',
 				name: 'operation',
 				type: 'options',
 				noDataExpression: true,
 				default: GET_CONTRACT,
+				displayOptions: { show: { resource: ['capability'] } },
 				options: [
 					{
 						name: 'Get Contract',
@@ -65,12 +78,32 @@ export class Algenta implements INodeType {
 						description: 'Fetch the live capability/discovery contract for the connected engine',
 						action: 'Get the engine capability contract',
 					},
+				],
+			},
+			{
+				displayName: 'Operation',
+				name: 'operation',
+				type: 'options',
+				noDataExpression: true,
+				default: QUERY_DATA,
+				displayOptions: { show: { resource: ['dataset'] } },
+				options: [
 					{
 						name: 'Query Data',
 						value: QUERY_DATA,
 						description: 'Run one governed exact query against an authorized, connected dataset',
 						action: 'Query governed data',
 					},
+				],
+			},
+			{
+				displayName: 'Operation',
+				name: 'operation',
+				type: 'options',
+				noDataExpression: true,
+				default: SIMULATE,
+				displayOptions: { show: { resource: ['workflow'] } },
+				options: [
 					{
 						name: 'Simulate',
 						value: SIMULATE,

@@ -22,7 +22,7 @@ network call, including when this node is wrapped as a tool inside an n8n AI Age
 
 Before doing anything below, have these ready:
 
-- **Node.js 18.10+** — and **pnpm 9+** as well, only if you build or develop this package from
+- **Node.js 24+** — and **pnpm 9+** as well, only if you build or develop this package from
   source instead of installing the published npm package.
 - **A running self-hosted Algenta engine**, reachable over HTTP — for example `http://localhost:8000`.
   This node never talks to an Algenta-hosted cloud endpoint; there isn't one to point it at. If you
