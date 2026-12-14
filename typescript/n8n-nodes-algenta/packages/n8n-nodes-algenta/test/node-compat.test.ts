@@ -5,15 +5,6 @@ import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 
 const packageRoot = resolve(__dirname, '..');
-const packageRequire = createRequire(resolve(packageRoot, 'package.json'));
-const workflowRequire = createRequire(packageRequire.resolve('n8n-workflow'));
-const runtimeRequire = createRequire(workflowRequire.resolve('@n8n/expression-runtime'));
-const { Isolate } = runtimeRequire('isolated-vm') as {
-	Isolate: new () => {
-		createContextSync(): { evalSync(source: string, options: { timeout: number }): unknown };
-		dispose(): void;
-	};
-};
 
 describe('Node compatibility', () => {
 	it('declares the runtime required by the resolved expression sandbox', () => {
@@ -28,6 +19,15 @@ describe('Node compatibility', () => {
 	});
 
 	it('evaluates JavaScript in the native expression sandbox', () => {
+		const packageRequire = createRequire(resolve(packageRoot, 'package.json'));
+		const workflowRequire = createRequire(packageRequire.resolve('n8n-workflow'));
+		const runtimeRequire = createRequire(workflowRequire.resolve('@n8n/expression-runtime'));
+		const { Isolate } = runtimeRequire('isolated-vm') as {
+			Isolate: new () => {
+				createContextSync(): { evalSync(source: string, options: { timeout: number }): unknown };
+				dispose(): void;
+			};
+		};
 		const isolate = new Isolate();
 		try {
 			const context = isolate.createContextSync();
