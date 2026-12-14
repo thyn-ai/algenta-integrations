@@ -18,11 +18,10 @@
     "turbo": "^2.11.14"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=24.0.0"
   },
   "packageManager": "pnpm@9.15.0",
   "pnpm": {
-    "neverBuiltDependencies": ["isolated-vm"],
     "overrides": {
       "hono": ">=4.13.16 <5.0.0",
       "stream-json": ">=3.5.0",
