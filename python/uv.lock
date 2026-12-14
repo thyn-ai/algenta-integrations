@@ -246,15 +246,15 @@ source = { editable = "." }
 
 [[package]]
 name = "algenta-sdk"
-version = "1.0.47"
+version = "1.0.48"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx" },
     { name = "pydantic" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/7e/a6/b4c320f001514481f2017a85c2c8d8b2edb1d44b4a8627f4d61f04403d5b/algenta_sdk-1.0.47.tar.gz", hash = "sha256:6571aa8289ac33e8339064734a4bea04e45c60299812ba735c2cbfbd9651ca82", size = 211701, upload-time = "2026-11-23T16:42:44.746Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/1b/db/1988f9ee8fdaf8d9066e03fe979df64ce748ba088823753edb045982f21e/algenta_sdk-1.0.48.tar.gz", hash = "sha256:9ae0800946b6ac76c16e0bb40b2f527fdd97783badaf770b9f782ce1900090d4", size = 211715, upload-time = "2026-12-13T15:35:16.555Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/22/bf/21c1cb8e43a1d46b776bc0cb04be52e9f272f5021fbb395fe1ed51303e61/algenta_sdk-1.0.47-py3-none-any.whl", hash = "sha256:51cd8e3e433bf74881d133eab4d7254f603a4988f5a2059b3f1dd900bcbdf65e", size = 175240, upload-time = "2026-11-23T16:42:43.694Z" },
+    { url = "https://files.pythonhosted.org/packages/e1/3b/57eef84411a965357601656f28b6fc667b810f1fe20733971d8c4ba7baa1/algenta_sdk-1.0.48-py3-none-any.whl", hash = "sha256:841723daf6a9aad38ddf12a9472e2c10452e4c2ab1fdc9da20e9800cd63a66b8", size = 175241, upload-time = "2026-12-13T15:35:15.292Z" },
 ]
 
 [[package]]
@@ -1338,7 +1338,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "algenta-sdk", specifier = ">=1.0.47" },
+    { name = "algenta-sdk", specifier = ">=1.0.48" },
     { name = "anyio", marker = "extra == 'dev'" },
     { name = "fastmcp", marker = "extra == 'dev'", specifier = ">=3" },
     { name = "google-adk", specifier = ">=2.10.0" },
@@ -1712,7 +1712,7 @@ dev = [
 requires-dist = [
     { name = "haystack-ai", specifier = ">=3.0.0,<3.6.0" },
     { name = "mcp", specifier = ">=1.29.0,<2.0.0" },
-    { name = "mcp-haystack", specifier = ">=1.4.0,<2.2.0" },
+    { name = "mcp-haystack", specifier = ">=1.4.0,<2.3.0" },
     { name = "pytest", marker = "extra == 'dev'" },
     { name = "pytest-cov", marker = "extra == 'dev'" },
     { name = "uvicorn", marker = "extra == 'dev'", specifier = ">=0.34" },
@@ -2342,7 +2342,7 @@ quickstart = [
 
 [package.metadata]
 requires-dist = [
-    { name = "algenta-sdk", specifier = ">=1.0.47" },
+    { name = "algenta-sdk", specifier = ">=1.0.48" },
     { name = "httpx", marker = "extra == 'dev'", specifier = ">=0.27" },
     { name = "langchain", marker = "extra == 'quickstart'", specifier = ">=1.4.0" },
     { name = "langchain-core", specifier = ">=1.6.0" },
@@ -4066,7 +4066,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "algenta-sdk", specifier = ">=1.0.47" },
+    { name = "algenta-sdk", specifier = ">=1.0.48" },
     { name = "anyio", marker = "extra == 'dev'" },
     { name = "fastmcp", marker = "extra == 'dev'", specifier = ">=3" },
     { name = "pydantic-ai-slim", extras = ["mcp"], specifier = ">=2.33.0" },
@@ -4925,7 +4925,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "algenta-sdk", specifier = ">=1.0.47" },
+    { name = "algenta-sdk", specifier = ">=1.0.48" },
     { name = "fastmcp", marker = "extra == 'dev'", specifier = ">=3" },
     { name = "fastmcp-slim", extras = ["client"], specifier = ">=3.4.0" },
     { name = "pytest", marker = "extra == 'dev'" },
@@ -5060,7 +5060,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "algenta-sdk", specifier = ">=1.0.47" },
+    { name = "algenta-sdk", specifier = ">=1.0.48" },
     { name = "langchain", specifier = ">=1.4.0" },
     { name = "langchain-algenta", editable = "langchain-algenta" },
     { name = "langgraph", specifier = ">=1.2.11" },
