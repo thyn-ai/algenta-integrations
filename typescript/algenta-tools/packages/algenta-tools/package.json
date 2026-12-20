@@ -62,7 +62,7 @@
     "@modelcontextprotocol/sdk": "^1.32.2",
     "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",
-    "ai": "^7.1.1",
+    "ai": "^7.1.5",
     "fast-check": "4.11.0",
     "tsup": "^9.0.0",
     "tsx": "^4.23.15",
