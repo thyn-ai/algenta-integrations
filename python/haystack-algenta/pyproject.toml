@@ -45,6 +45,8 @@ classifiers = [
 #   * Every stable `haystack-ai` release from 3.2.0 through 3.5.0 (3.2.0, 3.3.0, 3.4.0, 3.4.1,
 #     and 3.5.0) also passes all 63 tests, including direct verification of the private `State` /
 #     `Agent._run_step` / `_run_hooks` / `_validate_hooks` compatibility seam.
+#   * `haystack-ai` 3.6.0 with `mcp-haystack` 3.0.1 and `mcp` 1.30.0 also passes all 63 tests
+#     on Python 3.12.
 #   * `mcp-haystack` 1.4.1 with `mcp` 1.29.0 and 2.1.1 with `mcp` 1.30.0 both pass.
 #   * `mcp-haystack` 2.2.0 with `mcp` 1.30.0 and `haystack-ai` 3.5.0 passes all 63 tests on
 #     Python 3.12.
@@ -60,7 +62,7 @@ classifiers = [
 # at install time -- silently drifting past the versions this package (or CI) has ever actually
 # run against.
 dependencies = [
-    "haystack-ai>=3.0.0,<3.6.0",
+    "haystack-ai>=3.0.0,<3.7.0",
     "mcp-haystack>=1.4.0,<3.1.0",
     "mcp>=1.29.0,<2.0.0",
 ]
