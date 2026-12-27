@@ -26,8 +26,8 @@ importers:
   packages/algenta-tools:
     dependencies:
       '@ai-sdk/mcp':
-        specifier: ^2.0.115
-        version: 2.0.115(zod@4.6.7)
+        specifier: ^2.0.119
+        version: 2.0.119(zod@4.6.7)
     devDependencies:
       '@modelcontextprotocol/sdk':
         specifier: ^1.32.2
@@ -102,8 +102,8 @@ packages:
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
 
-  '@ai-sdk/mcp@2.0.115':
-    resolution: {integrity: sha512-2U3geBPLuyzaWWYlxOqM+8grCxG4utAPnx2/D/ZCgVm1e0JaZPk1inkcTS4SODuhQqKoZSm3tppEFAsXPUT6BA==}
+  '@ai-sdk/mcp@2.0.119':
+    resolution: {integrity: sha512-P0+GTtKoa1LcE46jli9Vgra4amIvAMxGYjsT5FCI/VMHYJLEhczanOC6XTLeP+YfbyO0C2lbbLsBUl7vVSbyUg==}
     engines: {node: '>=22'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -1552,10 +1552,10 @@ snapshots:
       '@vercel/oidc': 6.0.4
       zod: 4.6.7
 
-  '@ai-sdk/mcp@2.0.115(zod@4.6.7)':
+  '@ai-sdk/mcp@2.0.119(zod@4.6.7)':
     dependencies:
-      '@ai-sdk/provider': 4.0.40
-      '@ai-sdk/provider-utils': 5.0.92(zod@4.6.7)
+      '@ai-sdk/provider': 4.0.43
+      '@ai-sdk/provider-utils': 5.0.96(zod@4.6.7)
       cross-spawn: 8.0.0
       pkce-challenge: 5.0.2
       zod: 4.6.7
