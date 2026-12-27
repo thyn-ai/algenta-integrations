@@ -22,7 +22,7 @@
     "README.md"
   ],
   "scripts": {
-    "build": "tsup",
+    "build": "tsup && tsc --emitDeclarationOnly",
     "lint": "tsc --noEmit && tsc --noEmit -p examples",
     "test": "vitest run --coverage",
     "example": "tsx examples/try-it-locally.ts"
