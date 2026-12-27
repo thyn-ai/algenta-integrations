@@ -61,7 +61,7 @@
     "@n8n/node-cli": "*",
     "@types/node": "^22.20.8",
     "@vitest/coverage-v8": "^5.1.2",
-    "fast-check": "4.11.0",
+    "fast-check": "5.0.1",
     "n8n-workflow": "^3.5.1",
     "typescript": "^5.6.0",
     "vitest": "^5.1.2",
