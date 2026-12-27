@@ -62,10 +62,10 @@
     "@types/node": "^22.20.8",
     "@vitest/coverage-v8": "^5.1.2",
     "fast-check": "4.11.0",
-    "n8n-workflow": "^3.5.1",
+    "n8n-workflow": "^3.7.2",
     "typescript": "^5.6.0",
     "vitest": "^5.1.2",
-    "zod": "^3.25.0"
+    "zod": "^4.6.7"
   },
   "engines": {
     "node": ">=24.0.0"
