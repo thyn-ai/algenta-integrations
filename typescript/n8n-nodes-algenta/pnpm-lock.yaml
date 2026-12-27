@@ -6,7 +6,6 @@ settings:
 
 overrides:
   '@langchain/core': 1.3.4
-  zod: 3.25.76
   hono: '>=4.13.16 <5.0.0'
   stream-json: '>=3.5.0'
   '@hono/node-server': '>=2.1.11'
@@ -30,11 +29,11 @@ importers:
     dependencies:
       '@modelcontextprotocol/sdk':
         specifier: ^1.32.2
-        version: 1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76)
+        version: 1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7)
     devDependencies:
       '@n8n/node-cli':
         specifier: '*'
-        version: 1.5.3(@browserbasehq/sdk@2.31.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.62.1)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(zod@3.25.76))(@ibm-cloud/watsonx-ai@1.7.16)(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(@typescript-eslint/parser@8.70.0(eslint@9.29.0)(typescript@5.9.3))(@typescript-eslint/utils@8.75.0(eslint@9.29.0)(typescript@5.9.3))(eslint@9.29.0)(ibm-cloud-sdk-core@5.6.0)(ignore@7.0.17)(jsonwebtoken@9.0.3)(n8n-workflow@3.7.2(zod@3.25.76))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(playwright@1.62.1)(typescript@5.9.3)(ws@8.23.4)
+        version: 1.5.3(@browserbasehq/sdk@2.31.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.62.1)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(zod@4.6.7))(@ibm-cloud/watsonx-ai@1.7.16)(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(@typescript-eslint/parser@8.70.0(eslint@9.29.0)(typescript@5.9.3))(@typescript-eslint/utils@8.75.0(eslint@9.29.0)(typescript@5.9.3))(eslint@9.29.0)(ibm-cloud-sdk-core@5.6.0)(ignore@7.0.17)(jsonwebtoken@9.0.3)(n8n-workflow@3.7.2(zod@4.6.7))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(playwright@1.62.1)(typescript@5.9.3)(ws@8.23.4)
       '@types/node':
         specifier: ^22.20.8
         version: 22.20.8
@@ -46,7 +45,7 @@ importers:
         version: 4.11.0
       n8n-workflow:
         specifier: ^3.7.2
-        version: 3.7.2(zod@3.25.76)
+        version: 3.7.2(zod@4.6.7)
       typescript:
         specifier: ^5.6.0
         version: 5.9.3
@@ -54,8 +53,8 @@ importers:
         specifier: ^5.1.2
         version: 5.1.2(@opentelemetry/api@1.9.1)(@types/node@22.20.8)(@vitest/coverage-v8@5.1.2)(vite@7.3.6(@types/node@22.20.8)(yaml@2.9.1))
       zod:
-        specifier: 3.25.76
-        version: 3.25.76
+        specifier: ^4.6.7
+        version: 4.6.7
 
 packages:
 
@@ -69,7 +68,7 @@ packages:
   '@asteasolutions/zod-to-openapi@7.3.4':
     resolution: {integrity: sha512-/2rThQ5zPi9OzVwes6U7lK1+Yvug0iXu25olp7S0XsYmOqnyMfxH7gdSQjn/+DSOHRg7wnotwGJSyL+fBKdnEA==}
     peerDependencies:
-      zod: 3.25.76
+      zod: ^3.20.2
 
   '@babel/helper-string-parser@7.29.17':
     resolution: {integrity: sha512-iY5lvqFhfgMXp4o4zWads4NvQZXizBxzCoADPOgFMcMwk1XefAdBJbc9i1y94aflY57lokjOjRTa3AOOW9R7BQ==}
@@ -106,7 +105,7 @@ packages:
       deepmerge: ^4.3.1
       dotenv: ^16.4.5
       openai: ^4.62.1
-      zod: 3.25.76
+      zod: ^3.23.8
 
   '@cfworker/json-schema@4.1.8':
     resolution: {integrity: sha512-VwbbNDbsYFimYnp9xSdm37HwWj8EAomlWWdPB37wzxUF6CREMB5jXvJB2+/EwLiOVmbyotefzWekLWCwVhMM8Q==}
@@ -807,7 +806,7 @@ packages:
     engines: {node: '>=18'}
     peerDependencies:
       '@langchain/core': 1.3.4
-      zod: 3.25.76
+      zod: ^3.25.32 || ^4.2.0
 
   '@langchain/openai@1.4.1':
     resolution: {integrity: sha512-jaHk4TnLqWrQ1KYmavvwCImW6x8pBy6LLTK73tzSMg7HBLbq0g/l7EkpMcxZWDOvyufuCXUqO2bj47apcOhw6Q==}
@@ -847,7 +846,7 @@ packages:
     engines: {node: '>=18'}
     peerDependencies:
       '@cfworker/json-schema': ^4.1.1
-      zod: 3.25.76
+      zod: ^3.25 || ^4.0
     peerDependenciesMeta:
       '@cfworker/json-schema':
         optional: true
@@ -2671,7 +2670,7 @@ packages:
   n8n-workflow@3.7.2:
     resolution: {integrity: sha512-L8psgJVYG/nLSkKOLq3AM4o72yOAdRqMG+mVqdu+6NgDGvtxwqrDKYL3J4cghYJYr7s22kJEsYDue4bQwJ2svg==}
     peerDependencies:
-      zod: 3.25.76
+      zod: ^4.6.7
 
   nan@2.30.0:
     resolution: {integrity: sha512-P5mokDkSvCGBz6mZDD/2l+w9QoICRXdCyZ9ONGmTePr40oihJg3Kpn0YU3twKd6PJnwSlLBWNQeOT6yWEV2c4A==}
@@ -2766,7 +2765,7 @@ packages:
       '@smithy/hash-node': '>=4.3.0 <5'
       '@smithy/signature-v4': '>=5.4.0 <6'
       ws: ^8.18.0
-      zod: 3.25.76
+      zod: ^3.25 || ^4.0
     peerDependenciesMeta:
       '@aws-sdk/credential-provider-node':
         optional: true
@@ -3498,15 +3497,18 @@ packages:
   zod-to-json-schema@3.23.3:
     resolution: {integrity: sha512-TYWChTxKQbRJp5ST22o/Irt9KC5nj7CdBKYB/AosCRdj/wxEMvv4NNaj9XVUHDOIp53ZxArGhnw5HMZziPFjog==}
     peerDependencies:
-      zod: 3.25.76
+      zod: ^3.23.3
 
   zod-to-json-schema@3.25.2:
     resolution: {integrity: sha512-O/PgfnpT1xKSDeQYSCfRI5Gy3hPf91mKVDuYLUHZJMiDFptvP41MSnWofm8dnCm0256ZNfZIM7DSzuSMAFnjHA==}
     peerDependencies:
-      zod: 3.25.76
+      zod: ^3.25.28 || ^4
 
   zod@3.25.76:
     resolution: {integrity: sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==}
+
+  zod@4.6.7:
+    resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
 
 snapshots:
 
@@ -3560,17 +3562,17 @@ snapshots:
     transitivePeerDependencies:
       - encoding
 
-  '@browserbasehq/stagehand@1.14.0(@playwright/test@1.62.1)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(zod@3.25.76)':
+  '@browserbasehq/stagehand@1.14.0(@playwright/test@1.62.1)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(zod@4.6.7)':
     dependencies:
       '@anthropic-ai/sdk': 0.27.3
       '@browserbasehq/sdk': 2.31.0
       '@playwright/test': 1.62.1
       deepmerge: 4.3.1
       dotenv: 16.4.5
-      openai: 6.49.0(ws@8.23.4)(zod@3.25.76)
+      openai: 6.49.0(ws@8.23.4)(zod@4.6.7)
       ws: 8.23.4
-      zod: 3.25.76
-      zod-to-json-schema: 3.25.2(zod@3.25.76)
+      zod: 4.6.7
+      zod-to-json-schema: 3.25.2(zod@4.6.7)
     transitivePeerDependencies:
       - bufferutil
       - encoding
@@ -3803,20 +3805,20 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.3
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  '@langchain/classic@1.0.27(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4))(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4)':
+  '@langchain/classic@1.0.27(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)':
     dependencies:
-      '@langchain/core': 1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4)
-      '@langchain/openai': 1.4.1(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4))(ws@8.23.4)
-      '@langchain/textsplitters': 1.0.1(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4))
+      '@langchain/core': 1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
+      '@langchain/openai': 1.4.1(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(ws@8.23.4)
+      '@langchain/textsplitters': 1.0.1(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))
       handlebars: 4.7.10
       js-yaml: 4.3.3
       jsonpointer: 5.0.1
       openapi-types: 12.1.3
       uuid: 14.0.3
       yaml: 2.9.1
-      zod: 3.25.76
+      zod: 4.6.7
     optionalDependencies:
-      langsmith: 0.14.6(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4)
+      langsmith: 0.14.6(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
     transitivePeerDependencies:
       - '@aws-sdk/credential-provider-node'
       - '@modelcontextprotocol/sdk'
@@ -3828,22 +3830,22 @@ snapshots:
       - openai
       - ws
 
-  '@langchain/community@1.1.27(@browserbasehq/sdk@2.31.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.62.1)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(zod@3.25.76))(@ibm-cloud/watsonx-ai@1.7.16)(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4))(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(ibm-cloud-sdk-core@5.6.0)(ignore@7.0.17)(jsonwebtoken@9.0.3)(lodash@4.18.1)(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(pdf-parse@2.4.5)(playwright@1.62.1)(ws@8.23.4)':
+  '@langchain/community@1.1.27(@browserbasehq/sdk@2.31.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.62.1)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(zod@4.6.7))(@ibm-cloud/watsonx-ai@1.7.16)(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(ibm-cloud-sdk-core@5.6.0)(ignore@7.0.17)(jsonwebtoken@9.0.3)(lodash@4.18.1)(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(pdf-parse@2.4.5)(playwright@1.62.1)(ws@8.23.4)':
     dependencies:
-      '@browserbasehq/stagehand': 1.14.0(@playwright/test@1.62.1)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(zod@3.25.76)
+      '@browserbasehq/stagehand': 1.14.0(@playwright/test@1.62.1)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(zod@4.6.7)
       '@ibm-cloud/watsonx-ai': 1.7.16
-      '@langchain/classic': 1.0.27(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4))(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4)
-      '@langchain/core': 1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4)
-      '@langchain/openai': 1.4.1(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4))(ws@8.23.4)
+      '@langchain/classic': 1.0.27(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
+      '@langchain/core': 1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
+      '@langchain/openai': 1.4.1(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(ws@8.23.4)
       binary-extensions: 2.3.0
       flat: 5.0.2
       ibm-cloud-sdk-core: 5.6.0
       js-yaml: 4.3.3
-      langsmith: 0.14.6(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4)
+      langsmith: 0.14.6(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
       math-expression-evaluator: 2.0.7
-      openai: 6.49.0(ws@8.23.4)(zod@3.25.76)
+      openai: 6.49.0(ws@8.23.4)(zod@4.6.7)
       uuid: 14.0.3
-      zod: 3.25.76
+      zod: 4.6.7
     optionalDependencies:
       '@browserbasehq/sdk': 2.31.0
       ignore: 7.0.17
@@ -3860,15 +3862,15 @@ snapshots:
       - '@smithy/hash-node'
       - peggy
 
-  '@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4)':
+  '@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)':
     dependencies:
       '@cfworker/json-schema': 4.1.8
       '@standard-schema/spec': 1.1.0
       js-tiktoken: 1.0.21
-      langsmith: 0.14.6(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4)
+      langsmith: 0.14.6(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
       mustache: 4.2.0
       p-queue: 6.6.2
-      zod: 3.25.76
+      zod: 4.6.7
     transitivePeerDependencies:
       - '@modelcontextprotocol/sdk'
       - '@opentelemetry/api'
@@ -3877,48 +3879,48 @@ snapshots:
       - openai
       - ws
 
-  '@langchain/langgraph-checkpoint@1.2.3(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4))':
+  '@langchain/langgraph-checkpoint@1.2.3(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))':
     dependencies:
-      '@langchain/core': 1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4)
+      '@langchain/core': 1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
 
-  '@langchain/langgraph-sdk@1.18.1(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4))':
+  '@langchain/langgraph-sdk@1.18.1(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))':
     dependencies:
-      '@langchain/core': 1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4)
+      '@langchain/core': 1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
       '@langchain/protocol': 0.0.21
       '@types/json-schema': 7.0.15
       p-queue: 9.3.5
       p-retry: 7.1.1
 
-  '@langchain/langgraph@1.8.0(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4))(zod@3.25.76)':
+  '@langchain/langgraph@1.8.0(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(zod@4.6.7)':
     dependencies:
-      '@langchain/core': 1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4)
-      '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4))
-      '@langchain/langgraph-sdk': 1.18.1(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4))
+      '@langchain/core': 1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
+      '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))
+      '@langchain/langgraph-sdk': 1.18.1(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))
       '@langchain/protocol': 0.0.21
       '@standard-schema/spec': 1.1.0
-      zod: 3.25.76
+      zod: 4.6.7
     transitivePeerDependencies:
       - react
       - react-dom
 
-  '@langchain/openai@1.4.1(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4))(ws@8.23.4)':
+  '@langchain/openai@1.4.1(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(ws@8.23.4)':
     dependencies:
-      '@langchain/core': 1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4)
+      '@langchain/core': 1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
       js-tiktoken: 1.0.21
-      openai: 6.49.0(ws@8.23.4)(zod@3.25.76)
-      zod: 3.25.76
+      openai: 6.49.0(ws@8.23.4)(zod@4.6.7)
+      zod: 4.6.7
     transitivePeerDependencies:
       - '@aws-sdk/credential-provider-node'
       - '@smithy/hash-node'
       - '@smithy/signature-v4'
       - ws
 
-  '@langchain/openai@1.4.4(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4))(ws@8.23.4)':
+  '@langchain/openai@1.4.4(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(ws@8.23.4)':
     dependencies:
-      '@langchain/core': 1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4)
+      '@langchain/core': 1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
       js-tiktoken: 1.0.21
-      openai: 6.49.0(ws@8.23.4)(zod@3.25.76)
-      zod: 3.25.76
+      openai: 6.49.0(ws@8.23.4)(zod@4.6.7)
+      zod: 4.6.7
     transitivePeerDependencies:
       - '@aws-sdk/credential-provider-node'
       - '@smithy/hash-node'
@@ -3927,9 +3929,9 @@ snapshots:
 
   '@langchain/protocol@0.0.21': {}
 
-  '@langchain/textsplitters@1.0.1(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4))':
+  '@langchain/textsplitters@1.0.1(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))':
     dependencies:
-      '@langchain/core': 1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4)
+      '@langchain/core': 1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
       js-tiktoken: 1.0.21
 
   '@lezer/common@1.5.7': {}
@@ -3944,7 +3946,7 @@ snapshots:
 
   '@marijn/find-cluster-break@1.0.4': {}
 
-  '@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76)':
+  '@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7)':
     dependencies:
       '@hono/node-server': 2.1.11(hono@4.13.26)
       ajv: 8.20.0
@@ -3961,16 +3963,16 @@ snapshots:
       json-schema-typed: 8.0.2
       pkce-challenge: 5.0.1
       raw-body: 3.0.2
-      zod: 3.25.76
-      zod-to-json-schema: 3.25.2(zod@3.25.76)
+      zod: 4.6.7
+      zod-to-json-schema: 3.25.2(zod@4.6.7)
     optionalDependencies:
       '@cfworker/json-schema': 4.1.8
     transitivePeerDependencies:
       - supports-color
 
-  '@n8n/ai-node-sdk@1.5.3(@browserbasehq/sdk@2.31.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.62.1)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(zod@3.25.76))(@ibm-cloud/watsonx-ai@1.7.16)(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(ibm-cloud-sdk-core@5.6.0)(ignore@7.0.17)(jsonwebtoken@9.0.3)(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(playwright@1.62.1)(ws@8.23.4)':
+  '@n8n/ai-node-sdk@1.5.3(@browserbasehq/sdk@2.31.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.62.1)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(zod@4.6.7))(@ibm-cloud/watsonx-ai@1.7.16)(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(ibm-cloud-sdk-core@5.6.0)(ignore@7.0.17)(jsonwebtoken@9.0.3)(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(playwright@1.62.1)(ws@8.23.4)':
     dependencies:
-      '@n8n/ai-utilities': 1.5.3(@browserbasehq/sdk@2.31.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.62.1)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(zod@3.25.76))(@ibm-cloud/watsonx-ai@1.7.16)(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(ibm-cloud-sdk-core@5.6.0)(ignore@7.0.17)(jsonwebtoken@9.0.3)(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(playwright@1.62.1)(ws@8.23.4)
+      '@n8n/ai-utilities': 1.5.3(@browserbasehq/sdk@2.31.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.62.1)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(zod@4.6.7))(@ibm-cloud/watsonx-ai@1.7.16)(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(ibm-cloud-sdk-core@5.6.0)(ignore@7.0.17)(jsonwebtoken@9.0.3)(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(playwright@1.62.1)(ws@8.23.4)
     transitivePeerDependencies:
       - '@arcjet/redact'
       - '@aws-crypto/sha256-js'
@@ -4103,14 +4105,14 @@ snapshots:
       - ws
       - youtubei.js
 
-  '@n8n/ai-utilities@1.5.3(@browserbasehq/sdk@2.31.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.62.1)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(zod@3.25.76))(@ibm-cloud/watsonx-ai@1.7.16)(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(ibm-cloud-sdk-core@5.6.0)(ignore@7.0.17)(jsonwebtoken@9.0.3)(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(playwright@1.62.1)(ws@8.23.4)':
+  '@n8n/ai-utilities@1.5.3(@browserbasehq/sdk@2.31.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.62.1)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(zod@4.6.7))(@ibm-cloud/watsonx-ai@1.7.16)(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(ibm-cloud-sdk-core@5.6.0)(ignore@7.0.17)(jsonwebtoken@9.0.3)(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(playwright@1.62.1)(ws@8.23.4)':
     dependencies:
       '@ai-sdk/provider': 4.0.40
-      '@langchain/classic': 1.0.27(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4))(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4)
-      '@langchain/community': 1.1.27(@browserbasehq/sdk@2.31.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.62.1)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(zod@3.25.76))(@ibm-cloud/watsonx-ai@1.7.16)(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4))(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(ibm-cloud-sdk-core@5.6.0)(ignore@7.0.17)(jsonwebtoken@9.0.3)(lodash@4.18.1)(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(pdf-parse@2.4.5)(playwright@1.62.1)(ws@8.23.4)
-      '@langchain/core': 1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4)
-      '@langchain/openai': 1.4.4(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4))(ws@8.23.4)
-      '@langchain/textsplitters': 1.0.1(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4))
+      '@langchain/classic': 1.0.27(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
+      '@langchain/community': 1.1.27(@browserbasehq/sdk@2.31.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.62.1)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(zod@4.6.7))(@ibm-cloud/watsonx-ai@1.7.16)(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(ibm-cloud-sdk-core@5.6.0)(ignore@7.0.17)(jsonwebtoken@9.0.3)(lodash@4.18.1)(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(pdf-parse@2.4.5)(playwright@1.62.1)(ws@8.23.4)
+      '@langchain/core': 1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
+      '@langchain/openai': 1.4.4(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(ws@8.23.4)
+      '@langchain/textsplitters': 1.0.1(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))
       '@n8n/api-types': 2.5.2(zod@3.25.76)
       '@n8n/backend-network': 2.5.3
       '@n8n/errors': 1.4.0
@@ -4118,7 +4120,7 @@ snapshots:
       '@n8n/utils': 2.5.0
       '@thednp/dommatrix': 3.1.7
       js-tiktoken: 1.0.21
-      langchain: 1.2.30(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4))(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4)
+      langchain: 1.2.30(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
       lodash: 4.18.1
       n8n-workflow: 3.5.1(zod@3.25.76)
       pdf-parse: 2.4.5
@@ -4354,7 +4356,7 @@ snapshots:
     dependencies:
       callsites: 3.1.0
 
-  '@n8n/eslint-plugin-community-nodes@1.5.0(eslint@9.29.0)(n8n-workflow@3.7.2(zod@3.25.76))(typescript@5.9.3)':
+  '@n8n/eslint-plugin-community-nodes@1.5.0(eslint@9.29.0)(n8n-workflow@3.7.2(zod@4.6.7))(typescript@5.9.3)':
     dependencies:
       '@n8n/constants': 1.4.0
       '@n8n/utils': 2.5.0
@@ -4366,7 +4368,7 @@ snapshots:
       domhandler: 5.0.3
       eslint: 9.29.0
       fastest-levenshtein: 1.0.16
-      n8n-workflow: 3.7.2(zod@3.25.76)
+      n8n-workflow: 3.7.2(zod@4.6.7)
       pluralize: 8.0.0
       postcss: 8.5.35
       saxes: 6.0.0
@@ -4408,7 +4410,7 @@ snapshots:
       quickjs-emscripten-core: 0.32.0
       title-case: 3.0.3
       transliteration: 2.3.5
-      zod: 3.25.76
+      zod: 4.6.7
 
   '@n8n/inbound-auth@1.5.1(zod@3.25.76)':
     dependencies:
@@ -4420,12 +4422,12 @@ snapshots:
       - debug
       - supports-color
 
-  '@n8n/node-cli@1.5.3(@browserbasehq/sdk@2.31.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.62.1)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(zod@3.25.76))(@ibm-cloud/watsonx-ai@1.7.16)(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(@typescript-eslint/parser@8.70.0(eslint@9.29.0)(typescript@5.9.3))(@typescript-eslint/utils@8.75.0(eslint@9.29.0)(typescript@5.9.3))(eslint@9.29.0)(ibm-cloud-sdk-core@5.6.0)(ignore@7.0.17)(jsonwebtoken@9.0.3)(n8n-workflow@3.7.2(zod@3.25.76))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(playwright@1.62.1)(typescript@5.9.3)(ws@8.23.4)':
+  '@n8n/node-cli@1.5.3(@browserbasehq/sdk@2.31.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.62.1)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(zod@4.6.7))(@ibm-cloud/watsonx-ai@1.7.16)(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(@typescript-eslint/parser@8.70.0(eslint@9.29.0)(typescript@5.9.3))(@typescript-eslint/utils@8.75.0(eslint@9.29.0)(typescript@5.9.3))(eslint@9.29.0)(ibm-cloud-sdk-core@5.6.0)(ignore@7.0.17)(jsonwebtoken@9.0.3)(n8n-workflow@3.7.2(zod@4.6.7))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(playwright@1.62.1)(typescript@5.9.3)(ws@8.23.4)':
     dependencies:
       '@clack/prompts': 0.11.0
       '@eslint/js': 9.39.5
-      '@n8n/ai-node-sdk': 1.5.3(@browserbasehq/sdk@2.31.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.62.1)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(zod@3.25.76))(@ibm-cloud/watsonx-ai@1.7.16)(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(ibm-cloud-sdk-core@5.6.0)(ignore@7.0.17)(jsonwebtoken@9.0.3)(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(playwright@1.62.1)(ws@8.23.4)
-      '@n8n/eslint-plugin-community-nodes': 1.5.0(eslint@9.29.0)(n8n-workflow@3.7.2(zod@3.25.76))(typescript@5.9.3)
+      '@n8n/ai-node-sdk': 1.5.3(@browserbasehq/sdk@2.31.0)(@browserbasehq/stagehand@1.14.0(@playwright/test@1.62.1)(deepmerge@4.3.1)(dotenv@16.4.5)(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(zod@4.6.7))(@ibm-cloud/watsonx-ai@1.7.16)(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(ibm-cloud-sdk-core@5.6.0)(ignore@7.0.17)(jsonwebtoken@9.0.3)(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(playwright@1.62.1)(ws@8.23.4)
+      '@n8n/eslint-plugin-community-nodes': 1.5.0(eslint@9.29.0)(n8n-workflow@3.7.2(zod@4.6.7))(typescript@5.9.3)
       '@n8n/utils': 2.5.0
       '@oclif/core': 4.14.0
       change-case: 5.4.4
@@ -5980,7 +5982,7 @@ snapshots:
       jsonwebtoken: 9.0.3
       load-esm: 1.0.3
       mime-types: 2.1.35
-      retry-axios: 2.6.0(axios@1.23.0)
+      retry-axios: 2.6.0(axios@1.23.0(debug@4.3.4))
       tough-cookie: 4.1.3
     transitivePeerDependencies:
       - supports-color
@@ -6153,14 +6155,14 @@ snapshots:
 
   kuler@2.0.0: {}
 
-  langchain@1.2.30(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4))(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4):
+  langchain@1.2.30(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4):
     dependencies:
-      '@langchain/core': 1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4)
-      '@langchain/langgraph': 1.8.0(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4))(zod@3.25.76)
-      '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4))
-      langsmith: 0.14.6(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4)
+      '@langchain/core': 1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
+      '@langchain/langgraph': 1.8.0(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))(zod@4.6.7)
+      '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.3.4(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4))
+      langsmith: 0.14.6(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4)
       uuid: 14.0.3
-      zod: 3.25.76
+      zod: 4.6.7
     transitivePeerDependencies:
       - '@modelcontextprotocol/sdk'
       - '@opentelemetry/api'
@@ -6171,14 +6173,14 @@ snapshots:
       - react-dom
       - ws
 
-  langsmith@0.14.6(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@3.25.76))(ws@8.23.4):
+  langsmith@0.14.6(@modelcontextprotocol/sdk@1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7))(@opentelemetry/api@1.9.1)(@opentelemetry/sdk-trace-base@2.12.0(@opentelemetry/api@1.9.1))(openai@6.49.0(ws@8.23.4)(zod@4.6.7))(ws@8.23.4):
     dependencies:
       p-queue: 6.6.2
     optionalDependencies:
-      '@modelcontextprotocol/sdk': 1.32.3(@cfworker/json-schema@4.1.8)(zod@3.25.76)
+      '@modelcontextprotocol/sdk': 1.32.3(@cfworker/json-schema@4.1.8)(zod@4.6.7)
       '@opentelemetry/api': 1.9.1
       '@opentelemetry/sdk-trace-base': 2.12.0(@opentelemetry/api@1.9.1)
-      openai: 6.49.0(ws@8.23.4)(zod@3.25.76)
+      openai: 6.49.0(ws@8.23.4)(zod@4.6.7)
       ws: 8.23.4
 
   levn@0.4.1:
@@ -6340,7 +6342,7 @@ snapshots:
       - debug
       - supports-color
 
-  n8n-workflow@3.7.2(zod@3.25.76):
+  n8n-workflow@3.7.2(zod@4.6.7):
     dependencies:
       '@codemirror/autocomplete': 6.20.0
       '@n8n/constants': 1.5.1
@@ -6367,7 +6369,7 @@ snapshots:
       transliteration: 2.3.5
       uuid: 14.0.3
       xml2js: 0.6.2
-      zod: 3.25.76
+      zod: 4.6.7
     transitivePeerDependencies:
       - debug
       - supports-color
@@ -6440,10 +6442,10 @@ snapshots:
     dependencies:
       fn.name: 1.1.0
 
-  openai@6.49.0(ws@8.23.4)(zod@3.25.76):
+  openai@6.49.0(ws@8.23.4)(zod@4.6.7):
     optionalDependencies:
       ws: 8.23.4
-      zod: 3.25.76
+      zod: 4.6.7
 
   openapi-types@12.1.3: {}
 
@@ -6622,7 +6624,7 @@ snapshots:
 
   resolve-pkg-maps@1.0.0: {}
 
-  retry-axios@2.6.0(axios@1.23.0):
+  retry-axios@2.6.0(axios@1.23.0(debug@4.3.4)):
     dependencies:
       axios: 1.23.0(debug@4.3.4)
 
@@ -7144,8 +7146,10 @@ snapshots:
     dependencies:
       zod: 3.25.76
 
-  zod-to-json-schema@3.25.2(zod@3.25.76):
+  zod-to-json-schema@3.25.2(zod@4.6.7):
     dependencies:
-      zod: 3.25.76
+      zod: 4.6.7
 
   zod@3.25.76: {}
+
+  zod@4.6.7: {}
